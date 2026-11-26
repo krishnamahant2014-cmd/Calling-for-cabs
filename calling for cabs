@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calling For Cabs | Airport Taxi, Local Cabs & Outstation Taxi Booking</title>
+<meta name="description" content="Calling For Cabs offers reliable airport transfers (Delhi IGI, Chandigarh, Amritsar, Dehradun), local taxi and outstation one-way & round-trip cab booking. Book on WhatsApp.">
+<meta name="theme-color" content="#0a1428">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calling For Cabs | Airport Taxi, Local Cabs & Outstation Taxi Booking">
+<meta property="og:description" content="Calling For Cabs offers reliable airport transfers (Delhi IGI, Chandigarh, Amritsar, Dehradun), local taxi and outstation one-way & round-trip cab booking. Book on WhatsApp.">
+<meta property="og:site_name" content="Calling For Cabs">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmQ1NGEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZTBhMTAwIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNiIgZmlsbD0iIzBhMTQyOCIvPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik0xMiAzOGw0LTExYTUgNSAwIDAxNC43LTMuM2gyMi42QTUgNSAwIDAxNDggMjdsNCAxMXY4YTIgMiAwIDAxLTIgMmgtNWEyIDIgMCAwMS0yLTJ2LTJIMjF2MmEyIDIgMCAwMS0yIDJoLTVhMiAyIDAgMDEtMi0yeiIgZmlsbD0idXJsKCNnKSIvPgogIDxwYXRoIGQ9Ik0xOS41IDI4LjVsMi4zLTVoMjAuNGwyLjMgNXoiIGZpbGw9IiMwYTE0MjgiLz4KICA8Y2lyY2xlIGN4PSIxOSIgY3k9IjM4IiByPSIzIiBmaWxsPSIjMGExNDI4Ii8+CiAgPGNpcmNsZSBjeD0iNDUiIGN5PSIzOCIgcj0iMyIgZmlsbD0iIzBhMTQyOCIvPgogIDxyZWN0IHg9IjI2IiB5PSIxNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9InVybCgjZykiLz4KPC9zdmc+Cg==">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+/* Calling For Cabs — styles */
+:root{
+  --black:#05080f; --navy:#0a1428; --navy-2:#101d3a; --navy-3:#16294f;
+  --gold:#f5b800; --gold-2:#ffd54a; --white:#fff; --muted:#a9b4cc; --line:rgba(255,255,255,.1);
+  --wa:#25d366; --radius:18px; --shadow:0 20px 50px rgba(0,0,0,.35);
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --serif:'Playfair Display',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--font);background:var(--black);color:var(--white);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92%);margin-inline:auto}
+section{padding:90px 0}
+.eyebrow{display:inline-block;color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px}
+h1,h2,h3{font-family:var(--serif);line-height:1.15}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:14px}
+.lead{color:var(--muted);max-width:640px;font-size:1.05rem}
+.center{text-align:center}.center .lead{margin-inline:auto}
+.section-head{margin-bottom:48px}
+.gold{color:var(--gold)}
+.bg-navy{background:linear-gradient(180deg,var(--navy),var(--black))}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:.25s;font-family:inherit}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#111;box-shadow:0 10px 30px rgba(245,184,0,.3)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(245,184,0,.45)}
+.btn-wa{background:var(--wa);color:#04210f}
+.btn-wa:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.btn-outline{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.btn-ig{background:linear-gradient(45deg,#f9a03c,#e1306c 55%,#8a3ab9);color:#fff}
+.btn-ig:hover{transform:translateY(-3px)}
+.btn-block{width:100%}
+
+/* header */
+.header{position:fixed;inset:0 0 auto 0;z-index:100;transition:.3s;padding:14px 0}
+.header.scrolled{background:rgba(5,8,15,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:8px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:46px;height:46px}
+.brand b{display:block;font-family:var(--serif);font-size:1.15rem;letter-spacing:.06em;line-height:1.1}
+.brand small{display:block;color:var(--gold);font-size:.62rem;letter-spacing:.25em;text-transform:uppercase}
+.menu{display:flex;align-items:center;gap:26px}
+.menu a{font-size:.9rem;font-weight:500;color:#dfe6f5;position:relative;padding:6px 0}
+.menu a:not(.btn)::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:.25s}
+.menu a:not(.btn):hover::after,.menu a.active::after{width:100%}
+.menu a:hover,.menu a.active{color:var(--gold)}
+.menu .btn{padding:10px 20px;font-size:.85rem;color:#111}
+.menu .btn:hover{color:#111}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:#fff}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:6px auto;transition:.3s}
+.burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:130px 0 70px;background:var(--navy) url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgc2xpY2UiPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJza3kiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDMwNjBkIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC41NSIgc3RvcC1jb2xvcj0iIzBhMTQyOCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNjI5NGYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Imdsb3ciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjViODAwIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjViODAwIiBzdG9wLW9wYWNpdHk9IjAuMjgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InJvYWQiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTAxYTMwIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA1MDgwZiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0ic3VuIiBjeD0iMC41IiBjeT0iMC41IiByPSIwLjUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmQ1NGEiIHN0b3Atb3BhY2l0eT0iMC45Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZDU0YSIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI5MDAiIGZpbGw9InVybCgjc2t5KSIvPgogIDxnIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNyI+CiAgICA8Y2lyY2xlIGN4PSIxMjAiIGN5PSI5MCIgcj0iMS42Ii8+PGNpcmNsZSBjeD0iMzQwIiBjeT0iMTYwIiByPSIxLjIiLz48Y2lyY2xlIGN4PSI1NjAiIGN5PSI3MCIgcj0iMS41Ii8+CiAgICA8Y2lyY2xlIGN4PSI4MjAiIGN5PSIxNDAiIHI9IjEuMiIvPjxjaXJjbGUgY3g9IjEwMTAiIGN5PSI2MCIgcj0iMS42Ii8+PGNpcmNsZSBjeD0iMTI2MCIgY3k9IjEzMCIgcj0iMS4zIi8+CiAgICA8Y2lyY2xlIGN4PSIxNDUwIiBjeT0iODAiIHI9IjEuNSIvPjxjaXJjbGUgY3g9IjcwMCIgY3k9IjQwIiByPSIxIi8+PGNpcmNsZSBjeD0iMTE1MCIgY3k9IjIxMCIgcj0iMSIvPgogIDwvZz4KICA8Y2lyY2xlIGN4PSIxMTIwIiBjeT0iNTIwIiByPSIyMzAiIGZpbGw9InVybCgjc3VuKSIvPgogIDxyZWN0IHk9IjQzMCIgd2lkdGg9IjE2MDAiIGhlaWdodD0iMjAwIiBmaWxsPSJ1cmwoI2dsb3cpIi8+CiAgPHBhdGggZD0iTTAgNTYwIEwxNzAgMzgwIEwyNjAgNDcwIEw0MDAgMzAwIEw1NjAgNTAwIEw3MDAgMzgwIEw4NjAgNTIwIEwxMDEwIDM1MCBMMTE4MCA1MTAgTDEzMzAgNDAwIEwxNDcwIDUwMCBMMTYwMCA0MjAgTDE2MDAgNjQwIEwwIDY0MFoiIGZpbGw9IiMxNDI2NGEiIG9wYWNpdHk9IjAuOSIvPgogIDxwYXRoIGQ9Ik0wIDYxMCBMMTMwIDUwMCBMMjUwIDU3MCBMNDIwIDQ1MCBMNTkwIDU5MCBMNzYwIDQ5MCBMOTMwIDYwMCBMMTEwMCA0ODAgTDEyNzAgNTkwIEwxNDMwIDUxMCBMMTYwMCA1OTAgTDE2MDAgNzAwIEwwIDcwMFoiIGZpbGw9IiMwYzFhMzYiLz4KICA8cGF0aCBkPSJNMCA2NjAgTDE2MDAgNjYwIEwxNjAwIDkwMCBMMCA5MDBaIiBmaWxsPSIjMDUwODBmIi8+CiAgPHBhdGggZD0iTTcwMCA2NjAgTDkwMCA2NjAgTDE1MDAgOTAwIEwxMDAgOTAwWiIgZmlsbD0idXJsKCNyb2FkKSIvPgogIDxnIHN0cm9rZT0iI2Y1YjgwMCIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuOSI+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iNjcyIiB4Mj0iODAwIiB5Mj0iNjkwIi8+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iNzE4IiB4Mj0iODAwIiB5Mj0iNzQ4Ii8+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iNzgyIiB4Mj0iODAwIiB5Mj0iODI2Ii8+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iODYyIiB4Mj0iODAwIiB5Mj0iOTAwIi8+CiAgPC9nPgogIDxwYXRoIGQ9Ik03MDAgNjYwIEwxMDAgOTAwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiBzdHJva2Utd2lkdGg9IjMiLz4KICA8cGF0aCBkPSJNOTAwIDY2MCBMMTUwMCA5MDAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiIHN0cm9rZS13aWR0aD0iMyIvPgo8L3N2Zz4K') center/cover no-repeat;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(5,8,15,.92) 25%,rgba(5,8,15,.45));z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:.02em;margin-bottom:18px}
+.hero h1 span{display:block;color:var(--gold);font-size:.42em;font-style:italic;font-weight:500;margin-top:14px;letter-spacing:.01em}
+.hero p.sub{font-size:1.15rem;color:#d6deef;max-width:520px;margin-bottom:30px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.trust{display:flex;flex-wrap:wrap;gap:12px 26px;color:var(--muted);font-size:.88rem}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust svg{width:18px;height:18px;color:var(--gold)}
+
+/* forms */
+.card-form{background:rgba(10,20,40,.88);border:1px solid rgba(245,184,0,.35);border-radius:24px;padding:28px;box-shadow:var(--shadow);backdrop-filter:blur(10px)}
+.card-form h3{font-size:1.5rem;margin-bottom:4px}
+.card-form>p{color:var(--muted);font-size:.88rem;margin-bottom:18px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fgrid .full{grid-column:1/-1}
+label{display:block;font-size:.74rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+input,select,textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);color:#fff;border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;transition:.2s}
+textarea{resize:vertical;min-height:70px}
+select option{background:var(--navy);color:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(245,184,0,.18)}
+input::placeholder,textarea::placeholder{color:#7d89a6}
+input[type=date],input[type=time]{color-scheme:dark}
+.err{color:#ff8a8a;font-size:.8rem;margin-top:4px;display:none}
+.invalid+.err{display:block}.invalid{border-color:#ff6b6b}
+.form-note{font-size:.78rem;color:var(--muted);margin-top:12px;text-align:center}
+
+/* services */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.svc{background:linear-gradient(160deg,var(--navy-2),var(--navy));border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.svc:hover{transform:translateY(-8px);border-color:rgba(245,184,0,.6);box-shadow:var(--shadow)}
+.svc-top{height:130px;display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,rgba(245,184,0,.28),transparent 60%),linear-gradient(135deg,var(--navy-3),var(--navy))}
+.svc-top .ic{width:68px;height:68px;border-radius:20px;background:rgba(245,184,0,.12);border:1px solid rgba(245,184,0,.5);display:grid;place-items:center;color:var(--gold)}
+.svc-top svg{width:34px;height:34px}
+.svc-body{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.svc h3{font-size:1.2rem}
+.svc p{color:var(--muted);font-size:.92rem;flex:1}
+.link{color:var(--gold);font-weight:600;font-size:.9rem;display:inline-flex;gap:6px;align-items:center}
+.link:hover{gap:10px}
+
+/* airport */
+.airport{background:linear-gradient(160deg,var(--navy-2),var(--navy));border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.3s}
+.airport:hover{border-color:var(--gold);transform:translateY(-6px)}
+.airport .ic{width:50px;height:50px;border-radius:14px;background:rgba(245,184,0,.12);color:var(--gold);display:grid;place-items:center;margin-bottom:14px}
+.airport .ic svg{width:26px;height:26px}
+.airport h3{font-size:1.2rem;margin-bottom:6px}
+.airport p{color:var(--muted);font-size:.9rem;margin-bottom:16px}
+.checks{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 30px;margin-top:34px}
+.checks li{display:flex;gap:12px;align-items:flex-start;color:#dfe6f5}
+.checks svg{width:22px;height:22px;color:var(--gold);flex:none;margin-top:2px}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.visual{border-radius:26px;aspect-ratio:4/3.2;background:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgc2xpY2UiPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJza3kiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDMwNjBkIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC41NSIgc3RvcC1jb2xvcj0iIzBhMTQyOCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNjI5NGYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Imdsb3ciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjViODAwIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjViODAwIiBzdG9wLW9wYWNpdHk9IjAuMjgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InJvYWQiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTAxYTMwIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA1MDgwZiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0ic3VuIiBjeD0iMC41IiBjeT0iMC41IiByPSIwLjUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmQ1NGEiIHN0b3Atb3BhY2l0eT0iMC45Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZDU0YSIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI5MDAiIGZpbGw9InVybCgjc2t5KSIvPgogIDxnIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNyI+CiAgICA8Y2lyY2xlIGN4PSIxMjAiIGN5PSI5MCIgcj0iMS42Ii8+PGNpcmNsZSBjeD0iMzQwIiBjeT0iMTYwIiByPSIxLjIiLz48Y2lyY2xlIGN4PSI1NjAiIGN5PSI3MCIgcj0iMS41Ii8+CiAgICA8Y2lyY2xlIGN4PSI4MjAiIGN5PSIxNDAiIHI9IjEuMiIvPjxjaXJjbGUgY3g9IjEwMTAiIGN5PSI2MCIgcj0iMS42Ii8+PGNpcmNsZSBjeD0iMTI2MCIgY3k9IjEzMCIgcj0iMS4zIi8+CiAgICA8Y2lyY2xlIGN4PSIxNDUwIiBjeT0iODAiIHI9IjEuNSIvPjxjaXJjbGUgY3g9IjcwMCIgY3k9IjQwIiByPSIxIi8+PGNpcmNsZSBjeD0iMTE1MCIgY3k9IjIxMCIgcj0iMSIvPgogIDwvZz4KICA8Y2lyY2xlIGN4PSIxMTIwIiBjeT0iNTIwIiByPSIyMzAiIGZpbGw9InVybCgjc3VuKSIvPgogIDxyZWN0IHk9IjQzMCIgd2lkdGg9IjE2MDAiIGhlaWdodD0iMjAwIiBmaWxsPSJ1cmwoI2dsb3cpIi8+CiAgPHBhdGggZD0iTTAgNTYwIEwxNzAgMzgwIEwyNjAgNDcwIEw0MDAgMzAwIEw1NjAgNTAwIEw3MDAgMzgwIEw4NjAgNTIwIEwxMDEwIDM1MCBMMTE4MCA1MTAgTDEzMzAgNDAwIEwxNDcwIDUwMCBMMTYwMCA0MjAgTDE2MDAgNjQwIEwwIDY0MFoiIGZpbGw9IiMxNDI2NGEiIG9wYWNpdHk9IjAuOSIvPgogIDxwYXRoIGQ9Ik0wIDYxMCBMMTMwIDUwMCBMMjUwIDU3MCBMNDIwIDQ1MCBMNTkwIDU5MCBMNzYwIDQ5MCBMOTMwIDYwMCBMMTEwMCA0ODAgTDEyNzAgNTkwIEwxNDMwIDUxMCBMMTYwMCA1OTAgTDE2MDAgNzAwIEwwIDcwMFoiIGZpbGw9IiMwYzFhMzYiLz4KICA8cGF0aCBkPSJNMCA2NjAgTDE2MDAgNjYwIEwxNjAwIDkwMCBMMCA5MDBaIiBmaWxsPSIjMDUwODBmIi8+CiAgPHBhdGggZD0iTTcwMCA2NjAgTDkwMCA2NjAgTDE1MDAgOTAwIEwxMDAgOTAwWiIgZmlsbD0idXJsKCNyb2FkKSIvPgogIDxnIHN0cm9rZT0iI2Y1YjgwMCIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuOSI+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iNjcyIiB4Mj0iODAwIiB5Mj0iNjkwIi8+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iNzE4IiB4Mj0iODAwIiB5Mj0iNzQ4Ii8+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iNzgyIiB4Mj0iODAwIiB5Mj0iODI2Ii8+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iODYyIiB4Mj0iODAwIiB5Mj0iOTAwIi8+CiAgPC9nPgogIDxwYXRoIGQ9Ik03MDAgNjYwIEwxMDAgOTAwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiBzdHJva2Utd2lkdGg9IjMiLz4KICA8cGF0aCBkPSJNOTAwIDY2MCBMMTUwMCA5MDAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiIHN0cm9rZS13aWR0aD0iMyIvPgo8L3N2Zz4K') center/cover;border:1px solid rgba(245,184,0,.3);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.visual::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,8,15,.7),transparent 60%)}
+.visual .badge{position:absolute;left:20px;bottom:20px;z-index:2;background:rgba(5,8,15,.8);border:1px solid var(--gold);padding:10px 16px;border-radius:12px;font-size:.85rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{padding:8px 16px;border:1px solid rgba(245,184,0,.45);border-radius:999px;font-size:.85rem;color:var(--gold-2);background:rgba(245,184,0,.07)}
+
+/* fleet */
+.car{background:linear-gradient(160deg,var(--navy-2),var(--navy));border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.3s}
+.car:hover{transform:translateY(-8px);border-color:rgba(245,184,0,.6)}
+.car-img{height:190px;display:grid;place-items:center;background:radial-gradient(circle at 50% 100%,rgba(245,184,0,.22),transparent 65%),var(--navy-3);padding:16px}
+.car-img svg{width:86%;max-height:150px}
+.car-img img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.car-body{padding:22px}
+.car-tag{color:var(--gold);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.car h3{font-size:1.35rem;margin:4px 0 8px}
+.car p{color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.car-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem}
+.price{font-weight:700;color:var(--gold-2)}
+.price.ask{color:var(--muted);font-weight:500}
+.fleet-note{margin-top:26px;text-align:center;color:var(--muted);font-size:.88rem}
+
+/* why */
+.why{padding:26px;border-radius:var(--radius);border:1px solid var(--line);background:rgba(255,255,255,.025);transition:.3s}
+.why:hover{border-color:rgba(245,184,0,.5);background:rgba(245,184,0,.05)}
+.why svg{width:34px;height:34px;color:var(--gold);margin-bottom:14px}
+.why h3{font-size:1.1rem;margin-bottom:6px;font-family:var(--font);font-weight:700}
+.why p{color:var(--muted);font-size:.9rem}
+
+/* reviews */
+.review{background:var(--navy-2);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.review q{display:block;quotes:none;color:#e5ebf8;margin-bottom:16px}
+.review b{color:var(--gold)}.review small{display:block;color:var(--muted)}
+.empty-reviews{max-width:720px;margin-inline:auto;text-align:center;border:1px dashed rgba(245,184,0,.5);border-radius:var(--radius);padding:40px 28px;background:rgba(245,184,0,.04)}
+.empty-reviews h3{margin-bottom:10px}.empty-reviews p{color:var(--muted);margin-bottom:22px}
+.empty-reviews .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* cta band */
+.cta{background:linear-gradient(120deg,var(--gold),var(--gold-2));color:#111;padding:64px 0}
+.cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.cta h2{margin:0}.cta p{color:#2b2b2b}
+.cta .btn-dark{background:#0a1428;color:#fff}
+.cta .btn-dark:hover{transform:translateY(-3px)}
+
+/* page hero */
+.page-hero{padding:150px 0 70px;background:linear-gradient(180deg,rgba(5,8,15,.55),var(--black)),url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgc2xpY2UiPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJza3kiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDMwNjBkIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC41NSIgc3RvcC1jb2xvcj0iIzBhMTQyOCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNjI5NGYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Imdsb3ciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjViODAwIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjViODAwIiBzdG9wLW9wYWNpdHk9IjAuMjgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InJvYWQiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTAxYTMwIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA1MDgwZiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0ic3VuIiBjeD0iMC41IiBjeT0iMC41IiByPSIwLjUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmQ1NGEiIHN0b3Atb3BhY2l0eT0iMC45Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZDU0YSIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI5MDAiIGZpbGw9InVybCgjc2t5KSIvPgogIDxnIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNyI+CiAgICA8Y2lyY2xlIGN4PSIxMjAiIGN5PSI5MCIgcj0iMS42Ii8+PGNpcmNsZSBjeD0iMzQwIiBjeT0iMTYwIiByPSIxLjIiLz48Y2lyY2xlIGN4PSI1NjAiIGN5PSI3MCIgcj0iMS41Ii8+CiAgICA8Y2lyY2xlIGN4PSI4MjAiIGN5PSIxNDAiIHI9IjEuMiIvPjxjaXJjbGUgY3g9IjEwMTAiIGN5PSI2MCIgcj0iMS42Ii8+PGNpcmNsZSBjeD0iMTI2MCIgY3k9IjEzMCIgcj0iMS4zIi8+CiAgICA8Y2lyY2xlIGN4PSIxNDUwIiBjeT0iODAiIHI9IjEuNSIvPjxjaXJjbGUgY3g9IjcwMCIgY3k9IjQwIiByPSIxIi8+PGNpcmNsZSBjeD0iMTE1MCIgY3k9IjIxMCIgcj0iMSIvPgogIDwvZz4KICA8Y2lyY2xlIGN4PSIxMTIwIiBjeT0iNTIwIiByPSIyMzAiIGZpbGw9InVybCgjc3VuKSIvPgogIDxyZWN0IHk9IjQzMCIgd2lkdGg9IjE2MDAiIGhlaWdodD0iMjAwIiBmaWxsPSJ1cmwoI2dsb3cpIi8+CiAgPHBhdGggZD0iTTAgNTYwIEwxNzAgMzgwIEwyNjAgNDcwIEw0MDAgMzAwIEw1NjAgNTAwIEw3MDAgMzgwIEw4NjAgNTIwIEwxMDEwIDM1MCBMMTE4MCA1MTAgTDEzMzAgNDAwIEwxNDcwIDUwMCBMMTYwMCA0MjAgTDE2MDAgNjQwIEwwIDY0MFoiIGZpbGw9IiMxNDI2NGEiIG9wYWNpdHk9IjAuOSIvPgogIDxwYXRoIGQ9Ik0wIDYxMCBMMTMwIDUwMCBMMjUwIDU3MCBMNDIwIDQ1MCBMNTkwIDU5MCBMNzYwIDQ5MCBMOTMwIDYwMCBMMTEwMCA0ODAgTDEyNzAgNTkwIEwxNDMwIDUxMCBMMTYwMCA1OTAgTDE2MDAgNzAwIEwwIDcwMFoiIGZpbGw9IiMwYzFhMzYiLz4KICA8cGF0aCBkPSJNMCA2NjAgTDE2MDAgNjYwIEwxNjAwIDkwMCBMMCA5MDBaIiBmaWxsPSIjMDUwODBmIi8+CiAgPHBhdGggZD0iTTcwMCA2NjAgTDkwMCA2NjAgTDE1MDAgOTAwIEwxMDAgOTAwWiIgZmlsbD0idXJsKCNyb2FkKSIvPgogIDxnIHN0cm9rZT0iI2Y1YjgwMCIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuOSI+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iNjcyIiB4Mj0iODAwIiB5Mj0iNjkwIi8+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iNzE4IiB4Mj0iODAwIiB5Mj0iNzQ4Ii8+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iNzgyIiB4Mj0iODAwIiB5Mj0iODI2Ii8+CiAgICA8bGluZSB4MT0iODAwIiB5MT0iODYyIiB4Mj0iODAwIiB5Mj0iOTAwIi8+CiAgPC9nPgogIDxwYXRoIGQ9Ik03MDAgNjYwIEwxMDAgOTAwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiBzdHJva2Utd2lkdGg9IjMiLz4KICA8cGF0aCBkPSJNOTAwIDY2MCBMMTUwMCA5MDAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiIHN0cm9rZS13aWR0aD0iMyIvPgo8L3N2Zz4K') center/cover;text-align:center}
+.page-hero h1{font-size:clamp(2.2rem,5vw,3.6rem)}
+.page-hero p{color:var(--muted);max-width:620px;margin:12px auto 0}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start}
+.info{display:flex;flex-direction:column;gap:14px}
+.info-item{display:flex;gap:16px;align-items:center;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--navy-2)}
+.info-item .ic{width:46px;height:46px;border-radius:12px;background:rgba(245,184,0,.12);color:var(--gold);display:grid;place-items:center;flex:none}
+.info-item .ic svg{width:22px;height:22px}
+.info-item small{color:var(--muted);display:block;font-size:.78rem}
+.info-item b{font-size:1rem}
+.btn-stack{display:grid;gap:12px;margin-top:8px}
+
+/* legal */
+.legal{max-width:820px;margin-inline:auto}
+.legal h2{font-size:1.5rem;margin:34px 0 10px;color:var(--gold-2)}
+.legal p,.legal li{color:#cdd6ea;margin-bottom:10px}
+.legal ul{list-style:disc;padding-left:22px}
+.legal .upd{color:var(--muted);font-size:.85rem}
+
+/* footer */
+.footer{background:#03050a;border-top:1px solid var(--line);padding:70px 0 0}
+.fgrid4{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+.footer h4{font-family:var(--font);font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.footer li{margin-bottom:9px}
+.footer li a{color:var(--muted);font-size:.92rem}
+.footer li a:hover{color:var(--gold)}
+.footer .about{color:var(--muted);font-size:.9rem;margin:16px 0}
+.social{display:flex;gap:10px}
+.social a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:.25s}
+.social a:hover{background:var(--gold);color:#111;border-color:var(--gold)}
+.social svg{width:20px;height:20px}
+.copy{margin-top:50px;padding:22px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--muted);font-size:.84rem}
+.copy nav{display:flex;gap:18px;flex-wrap:wrap}.copy a:hover{color:var(--gold)}
+
+/* floating buttons */
+.floaters{position:fixed;right:18px;bottom:18px;z-index:90;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.fab{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.45);transition:.25s;position:relative}
+.fab svg{width:30px;height:30px}
+.fab:hover{transform:scale(1.1)}
+.fab-wa{background:var(--wa)}
+.fab-wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:pulse 2s infinite}
+.fab-ig{background:linear-gradient(45deg,#f9a03c,#e1306c 55%,#8a3ab9);width:50px;height:50px}
+.fab-ig svg{width:24px;height:24px}
+.fab-call{background:var(--gold);color:#111;width:50px;height:50px}
+.fab-call svg{width:22px;height:22px}
+@keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* responsive */
+@media (max-width:1020px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
+  .fgrid4{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .menu{position:fixed;inset:0 0 0 auto;width:min(320px,82vw);background:var(--navy);flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:100px 28px 28px;gap:18px;transform:translateX(100%);transition:.35s;box-shadow:-20px 0 40px rgba(0,0,0,.5)}
+  .menu.open{transform:none}
+  .menu a{font-size:1.05rem}
+  .burger{z-index:101;position:relative}
+}
+@media (max-width:620px){
+  section{padding:64px 0}
+  .grid-4,.grid-3,.grid-2,.checks,.fgrid,.fgrid4{grid-template-columns:1fr}
+  .hero{padding-top:110px}
+  .hero-btns .btn{flex:1 1 100%}
+  .card-form{padding:22px 18px}
+  .fab{width:54px;height:54px}
+  .brand b{font-size:1rem}
+}
+
+.page-hero{padding:120px 0 50px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TaxiService","name":"Calling For Cabs","description":"Taxi service for airport transfers, local rides and outstation one-way and round-trip journeys.","telephone":"+917988725832","founder":{"@type":"Person","name":"Ankit Sharma"},"sameAs":["https://www.instagram.com/_calling4cabs_/"],"areaServed":["Delhi","Chandigarh","Amritsar","Dehradun"],"openingHours":"Mo-Su 00:00-23:59"}</script>
+</head>
+<body>
+<header class="header"><div class="container nav">
+<a class="brand" href="#top" aria-label="Calling For Cabs home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmQ1NGEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZTBhMTAwIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNiIgZmlsbD0iIzBhMTQyOCIvPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik0xMiAzOGw0LTExYTUgNSAwIDAxNC43LTMuM2gyMi42QTUgNSAwIDAxNDggMjdsNCAxMXY4YTIgMiAwIDAxLTIgMmgtNWEyIDIgMCAwMS0yLTJ2LTJIMjF2MmEyIDIgMCAwMS0yIDJoLTVhMiAyIDAgMDEtMi0yeiIgZmlsbD0idXJsKCNnKSIvPgogIDxwYXRoIGQ9Ik0xOS41IDI4LjVsMi4zLTVoMjAuNGwyLjMgNXoiIGZpbGw9IiMwYTE0MjgiLz4KICA8Y2lyY2xlIGN4PSIxOSIgY3k9IjM4IiByPSIzIiBmaWxsPSIjMGExNDI4Ii8+CiAgPGNpcmNsZSBjeD0iNDUiIGN5PSIzOCIgcj0iMyIgZmlsbD0iIzBhMTQyOCIvPgogIDxyZWN0IHg9IjI2IiB5PSIxNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9InVybCgjZykiLz4KPC9zdmc+Cg==" alt="Calling For Cabs logo" width="46" height="46"><span><b>CALLING FOR CABS</b><small>Your Journey, Our Responsibility</small></span></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="menu" aria-label="Main navigation"><a href="#top" class="active">Home</a><a href="#services">Services</a><a href="#airport">Airport Taxi</a><a href="#outstation">Outstation</a><a href="#fleet">Fleet</a><a href="#about">About</a><a href="#contact">Contact</a><a class="btn btn-gold" href="#book">Book Your Cab</a></nav>
+</div></header>
+<main>
+
+
+<section class="hero" id="top"><div class="container hero-grid">
+<div>
+<span class="eyebrow">Taxi &amp; Travel Services</span>
+<h1>CALLING FOR CABS<span>Your Journey, Our Responsibility.</span></h1>
+<p class="sub">Reliable Airport Transfers, Local Rides &amp; Outstation Taxi Services.</p>
+<div class="hero-btns">
+<a class="btn btn-gold" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l1.500-4.500A2 2 0 018.400 5h7.200a2 2 0 011.900 1.500L19 11M5 11h14a2 2 0 012 2v4h-2M5 11a2 2 0 00-2 2v4h2m0 0a2 2 0 104 0m6 0a2 2 0 104 0M9 17h6"/></svg> Book Your Cab</a>
+<a class="btn btn-wa" href="https://wa.me/917988725832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> WhatsApp Now</a>
+</div>
+<ul class="trust"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg> Airport transfers</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg> One-way &amp; round trips</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg> 24/7 booking enquiries</li></ul>
+</div>
+<form class="card-form" id="booking-form" novalidate aria-labelledby="book-title">
+<span id="book" style="position:relative;top:-120px;display:block;height:0"></span>
+<h3 id="book-title">Book Your Cab</h3>
+<p>Fill in your trip details. Your request opens in WhatsApp, ready to send.</p>
+<div class="fgrid">
+<div><label for="name">Customer Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name"><div class="err">Please enter your name</div></div>
+<div><label for="mobile">Mobile Number</label><input id="mobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="10-digit number"><div class="err">Enter a valid mobile number</div></div>
+<div><label for="pickup">Pickup Location</label><input id="pickup" name="pickup" type="text" placeholder="City / area / airport"><div class="err">Enter pickup location</div></div>
+<div><label for="drop">Drop Location</label><input id="drop" name="drop" type="text" placeholder="City / area / airport"><div class="err">Enter drop location</div></div>
+<div><label for="date">Journey Date</label><input id="date" name="date" type="date"><div class="err">Choose a date</div></div>
+<div><label for="time">Pickup Time</label><input id="time" name="time" type="time"><div class="err">Choose a time</div></div>
+<div><label for="trip">Trip Type</label><select id="trip" name="trip"><option>One Way</option><option>Round Trip</option><option>Local</option><option>Airport Transfer</option></select></div>
+<div><label for="vehicle">Vehicle Preference</label><select id="vehicle" name="vehicle"><option>Any / Suggest best option</option></select></div>
+<div class="full"><label for="passengers">Number of Passengers</label><input id="passengers" name="passengers" type="number" min="1" max="30" value="2" inputmode="numeric"></div>
+<div class="full"><label for="message">Additional Message</label><textarea id="message" name="message" placeholder="Luggage, stops, flight number, special requests..."></textarea></div>
+<div class="full"><button class="btn btn-wa btn-block" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> Send Booking on WhatsApp</button></div>
+</div>
+<p class="form-note">We reply with availability and fare on WhatsApp.</p>
+</form>
+</div></section>
+
+<section id="services"><div class="container">
+<div class="section-head center reveal"><span class="eyebrow">What We Offer</span><h2>Our Services</h2><p class="lead">From quick city rides to long highway journeys, we have a cab for every trip.</p></div>
+<div class="grid-4"><article class="svc reveal" style="transition-delay:0ms">
+<div class="svc-top"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.500a1.500 1.500 0 00-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg></div></div>
+<div class="svc-body"><h3>Airport Pickup & Drop</h3><p>Punctual, comfortable transfers to and from major airports, booked in advance.</p><a class="link" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20an%20airport%20pickup%2Fdrop.%20Please%20share%20details." target="_blank" rel="noopener">Enquire now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></div></article><article class="svc reveal" style="transition-delay:70ms">
+<div class="svc-top"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l1.500-4.500A2 2 0 018.400 5h7.200a2 2 0 011.900 1.500L19 11M5 11h14a2 2 0 012 2v4h-2M5 11a2 2 0 00-2 2v4h2m0 0a2 2 0 104 0m6 0a2 2 0 104 0M9 17h6"/></svg></div></div>
+<div class="svc-body"><h3>Local City Taxi Service</h3><p>Hire a cab for shopping, meetings, appointments and everyday city travel.</p><a class="link" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20a%20local%20city%20taxi.%20Please%20share%20details." target="_blank" rel="noopener">Enquire now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></div></article><article class="svc reveal" style="transition-delay:140ms">
+<div class="svc-top"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.200-7-11a7 7 0 0114 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg></div></div>
+<div class="svc-body"><h3>Outstation Taxi Service</h3><p>Comfortable intercity travel with experienced drivers and clean vehicles.</p><a class="link" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20an%20outstation%20taxi.%20Please%20share%20details." target="_blank" rel="noopener">Enquire now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></div></article><article class="svc reveal" style="transition-delay:210ms">
+<div class="svc-top"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></div></div>
+<div class="svc-body"><h3>One-Way Cab Booking</h3><p>Travelling one way? Book a cab for a single journey between cities.</p><a class="link" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20a%20one-way%20cab.%20Please%20share%20details." target="_blank" rel="noopener">Enquire now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></div></article><article class="svc reveal" style="transition-delay:0ms">
+<div class="svc-top"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 013-3h15M7 22l-4-4 4-4m14 3v2a3 3 0 01-3 3H3"/></svg></div></div>
+<div class="svc-body"><h3>Round Trip Taxi Service</h3><p>Go and return with the same driver and vehicle for a hassle-free trip.</p><a class="link" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20a%20round-trip%20taxi.%20Please%20share%20details." target="_blank" rel="noopener">Enquire now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></div></article><article class="svc reveal" style="transition-delay:70ms">
+<div class="svc-top"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div></div>
+<div class="svc-body"><h3>Corporate Travel</h3><p>Dependable cabs for business travel, staff transport and client pickups.</p><a class="link" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20corporate%20travel%20cabs.%20Please%20share%20details." target="_blank" rel="noopener">Enquire now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></div></article><article class="svc reveal" style="transition-delay:140ms">
+<div class="svc-top"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-11 4 6 3-4 5 9z"/><circle cx="17" cy="6" r="1.500"/></svg></div></div>
+<div class="svc-body"><h3>Family Trips & Sightseeing</h3><p>Spacious cars for family holidays, hill-station trips and sightseeing tours.</p><a class="link" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20am%20planning%20a%20family%20trip%2Fsightseeing.%20Please%20share%20details." target="_blank" rel="noopener">Enquire now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></div></article><article class="svc reveal" style="transition-delay:210ms">
+<div class="svc-top"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l2-4M16 21l-2-4"/><circle cx="9" cy="14" r=".8" fill="currentColor"/><circle cx="15" cy="14" r=".8" fill="currentColor"/></svg></div></div>
+<div class="svc-body"><h3>Railway Station Pickup & Drop</h3><p>On-time pickups and drops at railway stations, day or night.</p><a class="link" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20a%20railway%20station%20pickup%2Fdrop.%20Please%20share%20details." target="_blank" rel="noopener">Enquire now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></div></article></div>
+</div></section>
+
+<section id="airport" class="bg-navy"><div class="container">
+<div class="section-head center reveal"><span class="eyebrow">Airport Taxi Services</span><h2>Airport Pickup &amp; Drop</h2><p class="lead">Start and end your flight journey stress-free with a reliable cab waiting for you.</p></div>
+<div class="grid-4"><article class="airport reveal" style="transition-delay:0ms">
+<div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.500a1.500 1.500 0 00-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg></div><h3>Dehradun Airport</h3><p>Reliable transfers for Dehradun, Mussoorie, Rishikesh and the surrounding hills.</p>
+<a class="btn btn-wa btn-block" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20an%20airport%20transfer%20for%20Dehradun%20Airport.%20Please%20share%20details." target="_blank" rel="noopener">Book on WhatsApp</a></article><article class="airport reveal" style="transition-delay:70ms">
+<div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.500a1.500 1.500 0 00-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg></div><h3>Amritsar Airport</h3><p>Comfortable airport pickup and drop for Amritsar and nearby cities.</p>
+<a class="btn btn-wa btn-block" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20an%20airport%20transfer%20for%20Amritsar%20Airport.%20Please%20share%20details." target="_blank" rel="noopener">Book on WhatsApp</a></article><article class="airport reveal" style="transition-delay:140ms">
+<div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.500a1.500 1.500 0 00-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg></div><h3>Delhi Airport (IGI)</h3><p>Advance-booked transfers to and from Indira Gandhi International Airport.</p>
+<a class="btn btn-wa btn-block" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20an%20airport%20transfer%20for%20Delhi%20Airport%20(IGI).%20Please%20share%20details." target="_blank" rel="noopener">Book on WhatsApp</a></article><article class="airport reveal" style="transition-delay:210ms">
+<div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.500a1.500 1.500 0 00-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg></div><h3>Chandigarh Airport</h3><p>Smooth pickups and drops for Chandigarh, Mohali, Panchkula and beyond.</p>
+<a class="btn btn-wa btn-block" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20an%20airport%20transfer%20for%20Chandigarh%20Airport.%20Please%20share%20details." target="_blank" rel="noopener">Book on WhatsApp</a></article></div>
+<ul class="checks reveal">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg><span><b>Reliable pickup &amp; drop</b> facilities for every flight</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg><span><b>Advance booking</b> so your cab is ready when you land</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg><span><b>Comfortable vehicles</b> with space for luggage</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg><span><b>On-time service</b> so you never miss a flight</span></li>
+</ul>
+</div></section>
+
+<section id="outstation"><div class="container split">
+<div class="reveal">
+<span class="eyebrow">Outstation Taxi Service</span>
+<h2>Long Journeys, Made Comfortable</h2>
+<p class="lead">Planning an intercity trip? Choose a one-way or round-trip cab and travel in comfort with an experienced driver.</p>
+<ul class="checks" style="grid-template-columns:1fr;margin-top:26px">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg><span><b>One-way &amp; round-trip</b> journeys</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg><span><b>Comfortable</b> long-distance travel</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg><span><b>Family &amp; group</b> trips</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg><span><b>Experienced drivers</b> who know the highways</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg><span><b>Clean &amp; well-maintained</b> vehicles</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.500l2.800 2.800L16 9.500"/></svg><span><b>Flexible</b> travel options to suit your plan</span></li>
+</ul>
+<div class="chips"><span class="chip">Delhi</span><span class="chip">Chandigarh</span><span class="chip">Amritsar</span><span class="chip">Dehradun</span><span class="chip">Haridwar</span><span class="chip">Rishikesh</span><span class="chip">Shimla</span><span class="chip">Manali</span><span class="chip">&amp; more</span></div>
+<div class="hero-btns" style="margin-top:28px"><a class="btn btn-gold" href="#book">Plan My Trip</a><a class="btn btn-outline" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20need%20an%20outstation%20taxi.%20Please%20share%20the%20fare%20and%20details." target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+</div>
+<div class="visual reveal" role="img" aria-label="Highway at dusk with mountains"><div class="badge">Highways, hills &amp; cities, we cover the route.</div></div>
+</div></section>
+
+<section id="fleet" class="bg-navy"><div class="container">
+<div class="section-head center reveal"><span class="eyebrow">Our Fleet</span><h2>Choose Your Ride</h2><p class="lead">Vehicles for every budget and group size.</p></div>
+<div class="grid-3" id="fleet-grid"></div>
+<p class="fleet-note">Availability and fares depend on your date and route. Message us on WhatsApp for the exact rate.</p>
+</div></section>
+
+<section id="why"><div class="container">
+<div class="section-head center reveal"><span class="eyebrow">Why Us</span><h2>Why Choose Calling For Cabs?</h2><p class="lead">Simple, honest and dependable taxi service.</p></div>
+<div class="grid-4"><div class="why reveal" style="transition-delay:0ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.800 4.600a5.500 5.500 0 00-7.800 0L12 5.700l-1-1.100a5.500 5.500 0 00-7.800 7.800L12 21l8.800-8.600a5.500 5.500 0 000-7.800z"/></svg><h3>Customer-Friendly Service</h3><p>Polite, helpful support from the first message to the end of your ride.</p></div><div class="why reveal" style="transition-delay:70ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.900 5.100L19 10l-5.100 1.900L12 17l-1.900-5.100L5 10l5.100-1.900zM19 16l.8 2.200L22 19l-2.200.8L19 22l-.8-2.200L16 19l2.200-.8z"/></svg><h3>Clean & Comfortable Cars</h3><p>Well-maintained, hygienic vehicles for a relaxed journey.</p></div><div class="why reveal" style="transition-delay:140ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg><h3>Experienced Drivers</h3><p>Drivers who know the routes and put your safety first.</p></div><div class="why reveal" style="transition-delay:210ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>On-Time Pickup</h3><p>We respect your schedule, especially for flights and trains.</p></div><div class="why reveal" style="transition-delay:0ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.600 13.400l-7.200 7.200a2 2 0 01-2.800 0L3 13V3h10l7.600 7.600a2 2 0 010 2.800z"/><circle cx="7.500" cy="7.500" r="1.200"/></svg><h3>Affordable & Transparent Pricing</h3><p>Clear fares shared before you confirm. No surprises.</p></div><div class="why reveal" style="transition-delay:70ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><h3>Easy Online Booking</h3><p>Fill the form and your booking request reaches us on WhatsApp instantly.</p></div><div class="why reveal" style="transition-delay:140ms"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.500a1.500 1.500 0 00-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg><h3>Airport & Outstation Expertise</h3><p>Regular experience on airport and long-distance routes.</p></div><div class="why reveal" style="transition-delay:210ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><h3>24/7 Booking Enquiry Support</h3><p>Send an enquiry any time of day or night on WhatsApp.</p></div></div>
+</div></section>
+
+<section id="reviews" class="bg-navy"><div class="container">
+<div class="section-head center reveal"><span class="eyebrow">Testimonials</span><h2>Customer Reviews</h2></div>
+<div id="reviews-wrap"><div class="empty-reviews reveal"><h3>Travelled with us?</h3><p>We only show genuine feedback from real customers. Share your experience and help others travel with confidence.</p>
+<div class="row"><a class="btn btn-wa" href="https://wa.me/917988725832?text=Hello%20Calling%20For%20Cabs%2C%20I%20would%20like%20to%20share%20my%20feedback%20about%20my%20ride%3A" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> Share Your Feedback</a><a class="btn btn-ig" href="https://www.instagram.com/_calling4cabs_/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg> Message on Instagram</a></div></div></div>
+</div></section>
+
+<section class="cta"><div class="container wrap">
+<div><h2>Ready to ride? Book in seconds.</h2><p>Send your trip details on WhatsApp and get a quick confirmation.</p></div>
+<div class="hero-btns" style="margin:0"><a class="btn btn-dark" href="https://wa.me/917988725832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> WhatsApp Now</a><a class="btn btn-outline" style="color:#111;border-color:#111" href="tel:+917988725832"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.200 2 19.800 19.800 0 01-8.600-3.100 19.500 19.500 0 01-6-6A19.800 19.800 0 012.100 4.200 2 2 0 014.100 2h3a2 2 0 012 1.700c.1 1 .4 1.900.7 2.800a2 2 0 01-.5 2.100L8.100 9.900a16 16 0 006 6l1.300-1.300a2 2 0 012.100-.4c.9.3 1.800.6 2.800.7a2 2 0 011.700 2z"/></svg> Call Now</a></div>
+</div></section>
+
+<div id="about">
+
+<section class="page-hero"><div class="container"><span class="eyebrow">About Us</span><h1>About Calling For Cabs</h1><p>Convenient, comfortable and reliable taxi services, built on trust.</p></div></section>
+<section><div class="container split">
+<div class="reveal"><span class="eyebrow">Who We Are</span><h2>Your Journey, Our Responsibility</h2>
+<p class="lead" style="margin-bottom:16px">Calling For Cabs aims to provide convenient, comfortable and reliable taxi services for airport transfers, local travel and outstation journeys.</p>
+<p class="lead" style="margin-bottom:16px">Founded and run by <b class="gold">Ankit Sharma</b>, we believe a good ride starts with simple booking, a clean car, a courteous driver and an on-time pickup.</p>
+<p class="lead">Whether you are catching an early flight, travelling to another city with family, or need a dependable cab for business, we are here to make your trip smooth and worry-free.</p>
+<div class="hero-btns" style="margin-top:28px"><a class="btn btn-gold" href="#book">Book Your Cab</a><a class="btn btn-wa" href="https://wa.me/917988725832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> WhatsApp Now</a></div></div>
+<div class="visual reveal" role="img" aria-label="Road journey at dusk"><div class="badge">Owner: Ankit Sharma</div></div>
+</div></section>
+<section class="bg-navy"><div class="container">
+<div class="section-head center reveal"><span class="eyebrow">Our Promise</span><h2>What You Can Expect</h2></div>
+<div class="grid-3">
+<div class="why reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><h3>Safety &amp; Reliability</h3><p>Experienced drivers and well-maintained vehicles on every trip.</p></div>
+<div class="why reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.600 13.400l-7.200 7.200a2 2 0 01-2.800 0L3 13V3h10l7.600 7.600a2 2 0 010 2.800z"/><circle cx="7.500" cy="7.500" r="1.200"/></svg><h3>Honest Pricing</h3><p>Fares are shared and agreed before your ride is confirmed.</p></div>
+<div class="why reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.800 4.600a5.500 5.500 0 00-7.800 0L12 5.700l-1-1.100a5.500 5.500 0 00-7.800 7.800L12 21l8.800-8.600a5.500 5.500 0 000-7.800z"/></svg><h3>Friendly Service</h3><p>Helpful, respectful support that treats every customer like family.</p></div>
+</div></div></section>
+<section class="cta"><div class="container wrap"><div><h2>Let us take you there.</h2><p>Message us on WhatsApp to plan your next ride.</p></div>
+<div class="hero-btns" style="margin:0"><a class="btn btn-dark" href="https://wa.me/917988725832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> WhatsApp Now</a><a class="btn btn-outline" style="color:#111;border-color:#111" href="#contact">Contact Us</a></div></div></section>
+</div>
+<div id="contact">
+
+<section class="page-hero"><div class="container"><span class="eyebrow">Get In Touch</span><h1>Contact Us</h1><p>Book a cab or ask a question. We usually reply fastest on WhatsApp.</p></div></section>
+<section><div class="container contact-grid">
+<div class="info reveal">
+<div class="info-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l1.500-4.500A2 2 0 018.400 5h7.200a2 2 0 011.900 1.500L19 11M5 11h14a2 2 0 012 2v4h-2M5 11a2 2 0 00-2 2v4h2m0 0a2 2 0 104 0m6 0a2 2 0 104 0M9 17h6"/></svg></div><div><small>Company</small><b>Calling For Cabs</b></div></div>
+<div class="info-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg></div><div><small>Owner</small><b>Ankit Sharma</b></div></div>
+<div class="info-item"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg></div><div><small>WhatsApp</small><b>+91 79887 25832</b></div></div>
+<div class="info-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></div><div><small>Instagram</small><b>@calling4cabs_</b></div></div>
+<div class="btn-stack">
+<a class="btn btn-gold" href="tel:+917988725832"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.200 2 19.800 19.800 0 01-8.600-3.100 19.500 19.500 0 01-6-6A19.800 19.800 0 012.100 4.200 2 2 0 014.100 2h3a2 2 0 012 1.700c.1 1 .4 1.900.7 2.800a2 2 0 01-.5 2.100L8.100 9.900a16 16 0 006 6l1.300-1.300a2 2 0 012.100-.4c.9.3 1.800.6 2.800.7a2 2 0 011.700 2z"/></svg> Call Now</a>
+<a class="btn btn-wa" href="https://wa.me/917988725832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> WhatsApp Booking</a>
+<a class="btn btn-ig" href="https://www.instagram.com/_calling4cabs_/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg> Chat on Instagram</a>
+</div></div>
+<form class="card-form reveal" id="contact-form" novalidate>
+<h3>Send an Enquiry</h3><p>Your message opens in WhatsApp so we can reply quickly.</p>
+<div class="fgrid">
+<div><label for="c-name">Your Name</label><input id="c-name" name="name" type="text" autocomplete="name"><div class="err">Please enter your name</div></div>
+<div><label for="c-mobile">Mobile Number</label><input id="c-mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel"><div class="err">Enter a valid mobile number</div></div>
+<div><label for="c-email">Email (optional)</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
+<div><label for="c-subject">Subject</label><select id="c-subject" name="subject"><option>Cab Booking</option><option>Airport Transfer</option><option>Outstation Trip</option><option>Corporate Travel</option><option>Feedback</option><option>Other</option></select></div>
+<div class="full"><label for="c-message">Message</label><textarea id="c-message" name="message" rows="5"></textarea><div class="err">Please write a short message</div></div>
+<div class="full"><button class="btn btn-wa btn-block" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> Send Enquiry on WhatsApp</button></div>
+</div></form>
+</div></section>
+</div>
+<div id="privacy-policy">
+<section class="page-hero"><div class="container"><span class="eyebrow">Legal</span><h1>Privacy Policy</h1></div></section>
+<section><div class="container legal"><p class="upd">Calling For Cabs &middot; Owner: Ankit Sharma</p><h2>Information we collect</h2><p>When you use our booking or enquiry form, you provide details such as your name, mobile number, pickup and drop locations, travel date and time, and any message you choose to add.</p><h2>How the form works</h2><p>Our forms do not store your data on this website. When you submit a form, your details are placed in a WhatsApp message that opens on your device. The message is sent only when you press send in WhatsApp, and it is then handled under WhatsApp's own terms and privacy policy.</p><h2>How we use your information</h2><ul><li>To respond to your enquiry and confirm your booking.</li><li>To arrange your pickup, drop and driver details.</li><li>To contact you about your trip if needed.</li></ul><h2>Sharing</h2><p>We do not sell your personal information. Trip details may be shared with the assigned driver only as needed to complete your ride.</p><h2>Third-party links</h2><p>This site links to WhatsApp, Instagram and Google Fonts. These services have their own privacy practices.</p><h2>Contact</h2><p>For any privacy question, message us on WhatsApp at +91 79887 25832.</p>
+<p style="margin-top:34px"><a class="btn btn-wa" href="https://wa.me/917988725832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> Questions? WhatsApp us</a></p></div></section>
+</div>
+<div id="terms-and-conditions">
+<section class="page-hero"><div class="container"><span class="eyebrow">Legal</span><h1>Terms &amp; Conditions</h1></div></section>
+<section><div class="container legal"><p class="upd">Calling For Cabs &middot; Owner: Ankit Sharma</p><h2>Bookings</h2><p>A booking request sent through this website is an enquiry. A booking is confirmed only after Calling For Cabs confirms availability and fare with you on WhatsApp or phone.</p><h2>Fares</h2><p>The fare is shared and agreed before confirmation. Tolls, parking, state taxes or waiting charges, where applicable, will be explained at the time of booking.</p><h2>Passenger responsibilities</h2><ul><li>Provide accurate pickup, drop, date and time details.</li><li>Be ready at the pickup point at the agreed time.</li><li>Treat the vehicle and driver with care and respect.</li><li>Do not carry illegal or hazardous items.</li></ul><h2>Vehicles</h2><p>Vehicle type is arranged according to your booking. In rare cases a similar vehicle of the same category may be provided, and we will inform you in advance.</p><h2>Delays and liability</h2><p>Delays caused by traffic, weather, road closures or other events beyond our control may occur. We will always do our best to keep you informed.</p><h2>Changes to these terms</h2><p>We may update these terms from time to time. Please contact us on WhatsApp with any question.</p>
+<p style="margin-top:34px"><a class="btn btn-wa" href="https://wa.me/917988725832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> Questions? WhatsApp us</a></p></div></section>
+</div>
+<div id="cancellation-policy">
+<section class="page-hero"><div class="container"><span class="eyebrow">Legal</span><h1>Cancellation Policy</h1></div></section>
+<section><div class="container legal"><p class="upd">Calling For Cabs &middot; Owner: Ankit Sharma</p><h2>Cancelling a booking</h2><p>If your plans change, please inform us on WhatsApp (+91 79887 25832) or by phone as early as possible so we can reassign the vehicle.</p><h2>Charges</h2><p>Any cancellation charge, if applicable, depends on the trip type and how close to the pickup time you cancel. It will be communicated clearly when your booking is confirmed.</p><h2>Changing a booking</h2><p>To change the date, time, pickup or drop location, message us as early as possible. Changes depend on vehicle availability.</p><h2>If we need to cancel</h2><p>In the unlikely event that we cannot provide a vehicle, we will inform you promptly and, where possible, suggest an alternative.</p>
+<p style="margin-top:34px"><a class="btn btn-wa" href="https://wa.me/917988725832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg> Questions? WhatsApp us</a></p></div></section>
+</div>
+</main>
+<footer class="footer"><div class="container">
+<div class="fgrid4">
+<div><a class="brand" href="#top"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmQ1NGEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZTBhMTAwIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNiIgZmlsbD0iIzBhMTQyOCIvPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik0xMiAzOGw0LTExYTUgNSAwIDAxNC43LTMuM2gyMi42QTUgNSAwIDAxNDggMjdsNCAxMXY4YTIgMiAwIDAxLTIgMmgtNWEyIDIgMCAwMS0yLTJ2LTJIMjF2MmEyIDIgMCAwMS0yIDJoLTVhMiAyIDAgMDEtMi0yeiIgZmlsbD0idXJsKCNnKSIvPgogIDxwYXRoIGQ9Ik0xOS41IDI4LjVsMi4zLTVoMjAuNGwyLjMgNXoiIGZpbGw9IiMwYTE0MjgiLz4KICA8Y2lyY2xlIGN4PSIxOSIgY3k9IjM4IiByPSIzIiBmaWxsPSIjMGExNDI4Ii8+CiAgPGNpcmNsZSBjeD0iNDUiIGN5PSIzOCIgcj0iMyIgZmlsbD0iIzBhMTQyOCIvPgogIDxyZWN0IHg9IjI2IiB5PSIxNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9InVybCgjZykiLz4KPC9zdmc+Cg==" alt="Calling For Cabs logo" width="46" height="46"><span><b>CALLING FOR CABS</b><small>Taxi &amp; Travel</small></span></a>
+<p class="about">Convenient, comfortable and reliable taxi services for airport transfers, local travel and outstation journeys.</p>
+<div class="social"><a href="https://wa.me/917988725832" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg></a><a href="https://www.instagram.com/_calling4cabs_/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="tel:+917988725832" aria-label="Call us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.200 2 19.800 19.800 0 01-8.600-3.100 19.500 19.500 0 01-6-6A19.800 19.800 0 012.100 4.200 2 2 0 014.100 2h3a2 2 0 012 1.700c.1 1 .4 1.900.7 2.800a2 2 0 01-.5 2.100L8.100 9.900a16 16 0 006 6l1.300-1.300a2 2 0 012.100-.4c.9.3 1.800.6 2.800.7a2 2 0 011.700 2z"/></svg></a></div></div>
+<div><h4>Quick Links</h4><ul><li><a href="#top">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#fleet">Our Fleet</a></li><li><a href="#book">Book Your Cab</a></li><li><a href="#contact">Contact Us</a></li></ul></div>
+<div><h4>Our Services</h4><ul><li><a href="#services">Airport Pickup &amp; Drop</a></li><li><a href="#services">Local City Taxi</a></li><li><a href="#outstation">Outstation Taxi</a></li><li><a href="#services">One-Way &amp; Round Trip</a></li><li><a href="#services">Corporate Travel</a></li></ul>
+<h4 style="margin-top:22px">Airport Taxi</h4><ul><li><a href="#airport">Dehradun Airport</a></li><li><a href="#airport">Amritsar Airport</a></li><li><a href="#airport">Delhi Airport (IGI)</a></li><li><a href="#airport">Chandigarh Airport</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="#contact">Calling For Cabs</a></li><li><a href="#contact">Owner: Ankit Sharma</a></li><li><a href="https://wa.me/917988725832" target="_blank" rel="noopener">WhatsApp: +91 79887 25832</a></li><li><a href="tel:+917988725832">Call: +91 79887 25832</a></li><li><a href="https://www.instagram.com/_calling4cabs_/" target="_blank" rel="noopener">Instagram: @calling4cabs_</a></li></ul></div>
+</div>
+<div class="copy"><span>&copy; <span class="yr">2026</span> Calling For Cabs. All rights reserved.</span>
+<nav aria-label="Legal"><a href="#privacy-policy">Privacy Policy</a><a href="#terms-and-conditions">Terms &amp; Conditions</a><a href="#cancellation-policy">Cancellation Policy</a></nav></div>
+</div></footer>
+<div class="floaters">
+<a class="fab fab-call" href="tel:+917988725832" aria-label="Call Calling For Cabs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.200 2 19.800 19.800 0 01-8.600-3.100 19.500 19.500 0 01-6-6A19.800 19.800 0 012.100 4.200 2 2 0 014.100 2h3a2 2 0 012 1.700c.1 1 .4 1.900.7 2.800a2 2 0 01-.5 2.100L8.100 9.900a16 16 0 006 6l1.300-1.300a2 2 0 012.100-.4c.9.3 1.800.6 2.800.7a2 2 0 011.700 2z"/></svg></a>
+<a class="fab fab-ig" href="https://www.instagram.com/_calling4cabs_/" target="_blank" rel="noopener" aria-label="Chat on Instagram @calling4cabs_"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+<a class="fab fab-wa" href="https://wa.me/917988725832" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1112 20.200z"/></svg></a>
+</div>
+<script>
+/* ============================================================
+   CALLING FOR CABS — OWNER SETTINGS
+   Edit this file to update vehicles, prices and reviews.
+   No coding knowledge needed — just change the text in quotes.
+   ============================================================ */
+window.SITE = {
+  name: "Calling For Cabs",
+  owner: "Ankit Sharma",
+  tagline: "Your Journey, Our Responsibility.",
+  whatsapp: "917988725832",               // used for https://wa.me/917988725832
+  phone: "+917988725832",                 // used for tel:+917988725832
+  phoneDisplay: "+91 79887 25832",
+  instagramHandle: "@calling4cabs_",
+  instagramUrl: "https://www.instagram.com/_calling4cabs_/",
+
+  /* ---------- FLEET ----------
+     price: leave "" to show "Ask for best rate on WhatsApp".
+            Or write e.g. "Starting ₹12/km" once you want to show a price.
+     image: optional. Put a photo in the /images/fleet/ folder and write
+            its path, e.g. "images/fleet/sedan.jpg". If empty, a
+            clean vehicle illustration is shown.
+  */
+  fleet: [
+    { name: "Hatchback", tag: "Budget Friendly",       type: "hatch", seats: "4 passengers",  desc: "Economical and easy for city rides, short trips and solo or couple travel.", price: "", image: "" },
+    { name: "Sedan",     tag: "Comfortable Travel",    type: "sedan", seats: "4 passengers",  desc: "Comfortable seating and boot space for airport transfers and intercity journeys.", price: "", image: "" },
+    { name: "SUV",       tag: "Family & Group Travel", type: "suv",   seats: "6–7 passengers", desc: "Strong, roomy and ideal for families and small groups on longer routes.", price: "", image: "" },
+    { name: "Ertiga",    tag: "Spacious Family Travel",type: "suv",   seats: "6–7 passengers", desc: "A spacious people-mover with comfortable seating for the whole family.", price: "", image: "" },
+    { name: "Innova Crysta", tag: "Premium Travel",    type: "suv",   seats: "6–7 passengers", desc: "Premium comfort and a smooth ride for long-distance and executive travel.", price: "", image: "" },
+    { name: "Tempo Traveller", tag: "Group Travel",    type: "van",   seats: "Large groups",   desc: "Made for big families, wedding parties, tours and corporate groups.", price: "", image: "" }
+  ],
+
+  /* ---------- CUSTOMER REVIEWS ----------
+     Add ONLY genuine reviews from real customers, e.g.
+     { name: "Customer Name", trip: "Delhi Airport Drop", text: "Their review text here." }
+     While this list is empty, the website shows an invitation to share feedback.
+  */
+  reviews: []
+};
+
+</script>
+<script>
+/* Calling For Cabs — site scripts */
+(function () {
+  var S = window.SITE || {};
+  var WA = "https://wa.me/" + (S.whatsapp || "917988725832");
+
+  function waLink(text) { return WA + "?text=" + encodeURIComponent(text); }
+  function openWA(text) {
+    var w = window.open(waLink(text), "_blank", "noopener");
+    if (!w) { window.location.href = waLink(text); }
+  }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  /* header / menu */
+  var header = document.querySelector(".header");
+  var burger = document.querySelector(".burger");
+  var menu = document.querySelector(".menu");
+  function onScroll() { if (header) header.classList.toggle("scrolled", window.scrollY > 30); }
+  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  if (burger && menu) {
+    burger.addEventListener("click", function () {
+      var open = menu.classList.toggle("open");
+      burger.classList.toggle("open", open);
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu.addEventListener("click", function (e) {
+      if (e.target.closest("a")) { menu.classList.remove("open"); burger.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); }
+    });
+  }
+
+  /* reveal on scroll */
+  var items = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+  } else { items.forEach(function (el) { el.classList.add("in"); }); }
+
+  /* vehicle illustrations */
+  function carSVG(type) {
+    var body = {
+      hatch: '<path d="M20 98l10-28q4-10 16-12l58-4q18 0 32 14l16 4q16 2 26 10 6 6 6 16v6H20z" fill="#f5b800"/><path d="M52 62l46-3q12 0 24 12H46z" fill="#0a1428" opacity=".85"/>',
+      sedan: '<path d="M14 98l12-26q4-9 15-11l46-6q14-14 38-14 22 0 36 14l26 8q20 3 28 12 6 5 6 15v8H14z" fill="#f5b800"/><path d="M92 50q10-8 30-8 16 0 26 8l8 12H84z" fill="#0a1428" opacity=".85"/>',
+      suv: '<path d="M12 100V76q0-8 8-12l22-6 12-14q6-6 16-6h78q12 0 20 8l18 12 14 4q10 4 10 14v24z" fill="#f5b800"/><path d="M66 46h64l10 14H56zM142 46l22 14h-18z" fill="#0a1428" opacity=".85"/>',
+      van: '<path d="M10 100V50q0-10 10-10h140q14 0 22 10l22 26q6 6 6 14v10z" fill="#f5b800"/><path d="M26 52h26v22H26zm36 0h26v22H62zm36 0h26v22H98zm36 0h24l14 22h-38z" fill="#0a1428" opacity=".85"/>'
+    };
+    return '<svg viewBox="0 0 240 130" role="img" aria-hidden="true">' +
+      '<ellipse cx="120" cy="116" rx="100" ry="7" fill="#000" opacity=".4"/>' +
+      (body[type] || body.sedan) +
+      '<g fill="#05080f"><circle cx="64" cy="102" r="15"/><circle cx="182" cy="102" r="15"/></g>' +
+      '<g fill="#8b95ad"><circle cx="64" cy="102" r="7"/><circle cx="182" cy="102" r="7"/></g></svg>';
+  }
+
+  /* fleet */
+  var fleetEl = document.getElementById("fleet-grid");
+  var fleet = S.fleet || [];
+  if (fleetEl) {
+    fleetEl.innerHTML = fleet.map(function (v, i) {
+      var media = v.image ? '<img src="' + esc(v.image) + '" alt="' + esc(v.name) + ' taxi" loading="lazy">' : carSVG(v.type);
+      var price = v.price ? '<span class="price">' + esc(v.price) + '</span>' : '<span class="price ask">Ask for best rate</span>';
+      var msg = "Hello Calling For Cabs, I would like to enquire about the " + v.name + ". Please share details and the best rate.";
+      return '<article class="car reveal" style="transition-delay:' + (i % 3) * 80 + 'ms">' +
+        '<div class="car-img">' + media + '</div><div class="car-body">' +
+        '<span class="car-tag">' + esc(v.tag) + '</span><h3>' + esc(v.name) + '</h3>' +
+        '<p>' + esc(v.desc) + '</p>' +
+        '<div class="car-meta"><span>' + esc(v.seats) + '</span>' + price + '</div>' +
+        '<a class="btn btn-wa btn-block" style="margin-top:16px" target="_blank" rel="noopener" href="' + waLink(msg) + '">Enquire on WhatsApp</a>' +
+        '</div></article>';
+    }).join("");
+    fleetEl.querySelectorAll(".reveal").forEach(function (el) { requestAnimationFrame(function () { el.classList.add("in"); }); });
+  }
+
+  /* vehicle preference dropdown */
+  var vehicleSel = document.getElementById("vehicle");
+  if (vehicleSel) {
+    vehicleSel.innerHTML = '<option value="Any / Suggest best option">Any / Suggest best option</option>' +
+      fleet.map(function (v) { return '<option value="' + esc(v.name) + '">' + esc(v.name) + " – " + esc(v.tag) + "</option>"; }).join("");
+  }
+
+  /* reviews */
+  var rv = document.getElementById("reviews-wrap");
+  if (rv) {
+    var list = S.reviews || [];
+    if (list.length) {
+      rv.innerHTML = '<div class="grid-3">' + list.map(function (r) {
+        return '<figure class="review reveal in"><q>' + esc(r.text) + '</q><b>' + esc(r.name) + '</b>' +
+          (r.trip ? '<small>' + esc(r.trip) + '</small>' : "") + '</figure>';
+      }).join("") + "</div>";
+    }
+  }
+
+  /* date min */
+  var today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  document.querySelectorAll('input[type="date"]').forEach(function (d) { d.min = today.toISOString().slice(0, 10); });
+
+  /* helpers */
+  function val(form, name) { var el = form.elements[name]; return el ? el.value.trim() : ""; }
+  function validate(form, rules) {
+    var ok = true, first = null;
+    rules.forEach(function (r) {
+      var el = form.elements[r.name]; if (!el) return;
+      var v = el.value.trim(), bad = !v || (r.test && !r.test(v));
+      el.classList.toggle("invalid", bad);
+      if (bad) { ok = false; if (!first) first = el; }
+    });
+    if (first) first.focus();
+    return ok;
+  }
+  function fmtDate(d) {
+    if (!d) return "";
+    var p = d.split("-"); return p[2] + "/" + p[1] + "/" + p[0];
+  }
+  var phoneOK = function (v) { return /^[+()\d\s-]{10,16}$/.test(v) && v.replace(/\D/g, "").length >= 10; };
+
+  /* booking form -> WhatsApp */
+  var book = document.getElementById("booking-form");
+  if (book) {
+    book.addEventListener("input", function (e) { e.target.classList.remove("invalid"); });
+    book.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var ok = validate(book, [
+        { name: "name" }, { name: "mobile", test: phoneOK }, { name: "pickup" },
+        { name: "drop" }, { name: "date" }, { name: "time" }
+      ]);
+      if (!ok) return;
+      var lines = [
+        "*New Cab Booking Request – Calling For Cabs*", "",
+        "*Name:* " + val(book, "name"),
+        "*Mobile:* " + val(book, "mobile"),
+        "*Pickup:* " + val(book, "pickup"),
+        "*Drop:* " + val(book, "drop"),
+        "*Journey Date:* " + fmtDate(val(book, "date")),
+        "*Pickup Time:* " + val(book, "time"),
+        "*Trip Type:* " + val(book, "trip"),
+        "*Vehicle:* " + val(book, "vehicle"),
+        "*Passengers:* " + val(book, "passengers")
+      ];
+      if (val(book, "message")) lines.push("*Message:* " + val(book, "message"));
+      lines.push("", "Please confirm availability and the fare. Thank you.");
+      openWA(lines.join("\n"));
+    });
+  }
+
+  /* contact form -> WhatsApp */
+  var contact = document.getElementById("contact-form");
+  if (contact) {
+    contact.addEventListener("input", function (e) { e.target.classList.remove("invalid"); });
+    contact.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!validate(contact, [{ name: "name" }, { name: "mobile", test: phoneOK }, { name: "message" }])) return;
+      var t = "*New Enquiry – Calling For Cabs*\n\n*Name:* " + val(contact, "name") +
+        "\n*Mobile:* " + val(contact, "mobile") +
+        (val(contact, "email") ? "\n*Email:* " + val(contact, "email") : "") +
+        "\n*Subject:* " + val(contact, "subject") +
+        "\n\n*Message:* " + val(contact, "message");
+      openWA(t);
+    });
+  }
+
+  /* year */
+  document.querySelectorAll(".yr").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+})();
+
+</script>
+</body>
+</html>
